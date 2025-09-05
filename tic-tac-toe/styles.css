@@ -1,0 +1,93 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #5a0136, #1c79dc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    animation: fadeIn 1s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.container {
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: rgba(228, 207, 231, 0.9);
+}
+h1 {
+    color: #021183;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(19, 5, 74, 0.3);
+}
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    margin: 20px auto;
+}
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: #dddff4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    color: #5979a9;
+    cursor: pointer;
+    border: 2px solid #4c88c5; 
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+.cell:hover {
+    background-color: #90caf9; 
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(3, 27, 181, 0.5);
+}
+button {
+    padding: 10px 20px;
+    background-color: #0527d2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+button:hover {
+    background-color: #033369;
+    transform: scale(1.05);
+}
+.message {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #94053c;
+    animation: slideIn 0.5s ease-in-out;
+}
+@keyframes slideIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+.highlight {
+    background-color: rgb(217, 168, 229);
+    animation: highlight 0.5s ease-in-out forwards;
+}
+@keyframes highlight {
+    0% { background-color: rgba(115, 204, 240, 0.768); }
+    50% { background-color: rgba(0, 204, 255, 0.8); }
+    100% { background-color: rgba(141, 215, 238, 0.892); }
+}
+.celebration {
+    animation: celebrate 1s ease-in-out forwards;
+}
+@keyframes celebrate {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
